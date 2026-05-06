@@ -1,0 +1,19 @@
+
+        * {
+            font-family: "Inter", sans-serif;
+        }
+
+        .bgimage {
+            background-image: url(./assets/hero-leaf1.png), url('./assets/hero-leaf2.png');
+            background-repeat: no-repeat;
+            background-position: left, right;
+            width: 100%;
+        }
+     
+        @media screen and (max-width: 567px) {
+            .bgimage{
+               background-image: url();
+            }
+            
+        }
+    
